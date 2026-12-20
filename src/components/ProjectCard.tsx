@@ -34,7 +34,18 @@ export default function ProjectCard({ project, index, onOpen }: { project: Proje
           </motion.div>
 
           <div className="absolute left-5 top-5 flex items-center gap-2 sm:left-7 sm:top-7">
-            <span className="font-display text-xl leading-none text-crimson-2">S</span>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" className="h-5 w-5" aria-hidden>
+              <defs>
+                <linearGradient id="pc" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stopColor="#ff2424"/>
+                  <stop offset="0.55" stopColor="#ed0000"/>
+                  <stop offset="1" stopColor="#a90000"/>
+                </linearGradient>
+              </defs>
+
+              <path fill="url(#pc)" d="M105 78H318c91 0 145 43 145 111 0 69-57 117-146 117H231l-27 128-93 0 59-285h145c36 0 57-17 57-43 0-25-20-40-56-40H168l-63-88Z"/>
+              <path fill="#000" d="M248 177h69c22 0 34 10 34 28s-13 30-35 30h-78l10-58Z"/>
+            </svg>
             <span className="text-[10px] font-bold tracking-[0.34em] text-bone/80">ORIGINAL</span>
           </div>
           <span className="absolute right-5 top-5 rounded border border-white/30 px-1.5 py-px text-[10px] font-bold text-bone sm:right-7 sm:top-7">{project.year}</span>

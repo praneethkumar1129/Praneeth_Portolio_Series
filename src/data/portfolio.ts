@@ -1,5 +1,5 @@
 /**
- * Central portfolio data — generated from Sushmita's resume (Sushmita_dasari.pdf).
+ * Central portfolio data — generated from Praneeth's resume (Yeturi_Praneeth_Resume.pdf).
  * Every fact on the site comes from this file. Update it here and the whole site follows.
  * Nothing here should be added unless it appears on the resume.
  */
@@ -7,58 +7,58 @@
 export type Palette = { from: string; via: string; to: string; accent: string };
 
 export const profile = {
-  fullName: 'Dasari Venkata Ratna Sri Sushmita',
-  displayName: 'Sushmita Dasari',
-  firstName: 'SUSHMITA',
+  fullName: 'Yeturi Praneeth Kumar',
+  displayName: 'Yeturi Praneeth Kumar',
+  firstName: 'Praneeth',
   seriesTag: 'THE SERIES',
   /** Fictional studio card shown at the very start of the opening sequence. */
-  originalLabel: 'A DASARI ORIGINAL',
+  originalLabel: 'A Yeturi ORIGINAL',
   role: 'Full-Stack Developer',
-  tagline: ['Full-Stack Developer', 'AI / ML', 'Java'],
+  tagline: ['Full-Stack Developer', 'CSE(AI)', 'Java'],
   intro:
-    'A B.Tech Artificial Intelligence & Machine Learning student (CGPA 9.10) and full-stack developer building AI-powered platforms, payment systems and multi-tenant SaaS with Java, Python, React, Node.js and Docker.',
-  location: 'Surampalem, Andhra Pradesh',
-  email: 'sushmitadasari17@gmail.com',
+    'A B.Tech Computer Science and Engineering(Artificial Intelligence) student (CGPA 8.59) and full-stack developer building AI-powered platforms, payment systems and multi-tenant SaaS with Java, Python, React, Node.js and Docker.',
+  location: 'Anantapur, Andhra Pradesh',
+  email: 'praneethkumar1129@gmail.com',
   links: {
-    linkedin: 'https://www.linkedin.com/in/sushmita-dasari-227a40284/',
-    github: 'https://github.com/Sushmitadasari',
+    linkedin: 'https://www.linkedin.com/in/praneeth-kumar-yeturi-b35194312/',
+    github: 'https://github.com/praneethkumar1129',
   },
-  resumePdf: '/assets/Sushmita_Dasari_Resume.pdf',
+  resumePdf: '/assets/Yeturi_Praneeth_Resume.pdf',
   portrait: {
     src: '/assets/portrait-720.webp',
     srcSet: '/assets/portrait-420.webp 420w, /assets/portrait-720.webp 720w, /assets/portrait-1100.webp 1100w',
-    alt: 'Portrait of Sushmita Dasari',
+    alt: 'Portrait of Praneeth Kumar',
   },
   interests: ['System Design', 'Cloud Computing (AWS)', 'Machine Learning'],
 };
 
 export const education = [
   {
-    school: 'Aditya Engineering College',
-    place: 'Surampalem',
-    degree: 'Bachelor of Technology — Artificial Intelligence and Machine Learning',
-    period: 'October 2023 – Present',
-    score: 'CGPA 9.10',
+    school: 'Madanapalle Institute of Technology and Science',
+    place: 'Madanapalle',
+    degree: 'Bachelor of Technology — Computer Science and Engineering (Artificial Intelligence)',
+    period: 'October 2024 – Present',
+    score: 'CGPA 8.59',
   },
   {
-    school: 'Sri Chaitanya Junior College',
-    place: 'Kakinada',
+    school: 'Narayana Junior College',
+    place: 'Anantapur',
     degree: 'BIEAP — MPC',
-    period: 'June 2021 – May 2023',
-    score: 'Score 925/1000',
+    period: 'June 2022 – May 2024',
+    score: 'Score 893/1000',
   },
 ];
 
 export const experience = [
   {
-    company: 'Technical Hub Pvt Ltd',
-    role: 'Trainee',
-    place: 'Surampalem, AP',
-    period: 'May 2025 – June 2026',
+    company: 'PragyaShal Cloud Academy',
+    role: 'AI Engineer Intern',
+    place: 'Madanapalle, AP',
+    period: 'Jun 2026 – Jul 2026',
     points: [
-      'Completed one year of intensive Full-Stack Development (FSD) training covering frontend, backend, database integration, and deployment workflows.',
-      'Developed responsive and functional web applications by implementing user interfaces, server-side logic, and database connectivity.',
-      'Deployed and managed web applications while applying version control, debugging, and end-to-end development practices.',
+      'Developed an AI-powered multi-agent business KPI investigation and root-cause analysis system using Python, FastAPI, LangGraph, Gemini API, and Google Cloud services.',
+      'Built a Cloud data pipeline using BigQuery, Cloud Functions, Pub/Sub, and Cloud Storage for ETL and analytics across sales, inventory, marketing, customer, and financial data.',
+      'Integrated Isolation Forest for anomaly detection and Gemini AI to generate business insights, executive dashboards, and automated reports.',
     ],
   },
 ];
@@ -85,8 +85,8 @@ export const projects: Project[] = [
   {
     id: 'policyguard-ai',
     title: 'PolicyGuard AI',
-    year: '2026',
-    genre: 'AI • NLP • LLM',
+    year: '2025',
+    genre: 'AI • NLP • LLM • REST API',
     logline: 'An AI-powered policy analysis platform across web, browser extension, mobile and desktop applications.',
     stack: ['Python', 'NLP', 'LLM', 'REST API'],
     build: [
@@ -107,36 +107,33 @@ export const projects: Project[] = [
       { value: '45%', label: 'faster decision turnaround' },
       { value: '8', label: 'policy categories' },
     ],
-    // The resume links to https://github.com/Sushmitadasari/PolicyGuard-AI, which is not public yet (404).
-    // Add `github: 'https://github.com/Sushmitadasari/PolicyGuard-AI',` back once the repo is public.
     palette: { from: '#2a0610', via: '#7a0f24', to: '#0b0710', accent: '#ff3d5a' },
     motif: 'shield',
   },
   {
     id: 'payment-gateway',
     title: 'Payment Gateway System',
-    year: '2026',
-    genre: 'Full-Stack • Fintech • Microservices',
-    logline: 'A full-stack UPI & card payment gateway built around a strict payment state machine.',
-    stack: ['Node.js', 'Express', 'PostgreSQL', 'React', 'Docker'],
+    year: '2025',
+    genre: 'FinTech • Microservices • Real-Time',
+    logline: 'A production-grade payment gateway with state-machine transaction flows, microservices architecture and real-time webhooks.',
+    stack: ['Node.js', 'Express.js', 'React', 'PostgreSQL', 'Docker', 'Stripe API'],
     build: [
-      'Built full-stack UPI & card payment gateway processing 1,000+ transactions at 99.8% uptime with a strict payment state machine (processing → success/failed).',
-      'Dockerized microservice architecture cut deployment setup by 70%; backend optimizations reduced API response time by 40% and tripled throughput under load.',
+      'Built a production-grade payment gateway processing 1,000+ transactions with 99.8% uptime using state-machine transaction flows and microservices architecture.',
+      'Implemented real-time webhook notifications, idempotency keys, and retry logic to ensure zero duplicate charges across all payment events.',
     ],
     features: [
-      'UPI & card payments',
-      'Strict payment state machine (processing → success / failed)',
-      'Dockerized microservice architecture',
-      'Backend optimizations for load',
+      'State-machine transaction flows',
+      'Microservices architecture',
+      'Real-time webhook notifications',
+      'Idempotency keys & retry logic',
+      'Zero duplicate charges',
     ],
     metrics: [
       { value: '1,000+', label: 'transactions processed' },
       { value: '99.8%', label: 'uptime' },
-      { value: '70%', label: 'less deployment setup' },
-      { value: '40%', label: 'faster API response' },
-      { value: '3×', label: 'throughput under load' },
+      { value: '0', label: 'duplicate charges' },
     ],
-    github: 'https://github.com/Sushmitadasari/Payment-gateway-system-Project',
+    github: 'https://github.com/praneethkumar1129/Payment-gateway-system-Project',
     palette: { from: '#1a0d02', via: '#8a4a07', to: '#0a0806', accent: '#ffb547' },
     motif: 'flow',
   },
@@ -163,11 +160,11 @@ export const projects: Project[] = [
       { value: '0', label: 'unauthorized-access incidents' },
       { value: '45m → <2m', label: 'environment setup time' },
     ],
-    github: 'https://github.com/Sushmitadasari/Multi-Tenant-SaaS-Platform',
+    github: 'https://github.com/praneethkumar1129/Multi-Tenant-SaaS-Platform',
     palette: { from: '#04121f', via: '#0f4c6e', to: '#05080d', accent: '#4cc9ff' },
     motif: 'tenants',
   },
-];
+]; 
 
 export type Achievement = {
   id: string;
@@ -180,41 +177,26 @@ export type Achievement = {
 
 export const achievements: Achievement[] = [
   {
-    id: 'algouniversity',
-    title: 'Tech Fellow',
-    org: 'AlgoUniversity',
-    detail: 'Selected through competitive national selection — advanced DSA, algorithm optimization, and competitive coding.',
-    laurel: 'National Selection',
-  },
-  {
-    id: 'flipkart-grid',
-    title: 'Semi-Finalist',
-    org: 'Flipkart GRiD 7.0',
-    detail: 'Competed among top national engineering talent.',
-    laurel: 'Semi-Finalist',
-    link: 'https://drive.google.com/file/d/16pXA2hssyJqlYMr27wfi6U4bjKDLvh9f/view?usp=drive_link',
-  },
-  {
-    id: 'branch-topper',
-    title: 'AIML Branch Topper',
-    org: 'B.Tech AI & ML',
-    detail: '9.24 SGPA for the semester.',
-    laurel: 'Branch Topper',
-  },
-  {
-    id: 'competitive-coding',
-    title: '850+ Problems Solved',
-    org: 'LeetCode • GFG • CodeChef',
-    detail: 'LeetCode: 350+ DSA problems (peak rating 1442). GFG: 300+ problems (rating 1436). CodeChef: 200+ problems.',
-    laurel: 'Competitive Coding',
-  },
-  {
-    id: 'hackerrank',
-    title: '5-Star Badges',
-    org: 'HackerRank',
-    detail: '5-star badges in C, Python, Java, and SQL.',
-    laurel: 'Four Languages',
-  },
+  id: 'kodemaster',
+  title: '1st Prize Winner',
+  org: 'Kodemaster.ai Hackathon',
+  detail: 'Secured first place in the hackathon, winning ₹35,000 prize money.',
+  laurel: '1st Prize • ₹35,000',
+},
+{
+  id: 'hackathon-360',
+  title: 'Top 12 Finalist',
+  org: 'Hackathon 360° 2.0',
+  detail: 'Ranked among the top 12 teams out of 300+ participating teams.',
+  laurel: 'Top 12 • ₹4,000',
+},
+{
+  id: 'hackerrank',
+  title: '4-Star Badges',
+  org: 'HackerRank',
+  detail: 'Achieved 4-star ratings in SQL, Python, and C programming.',
+  laurel: 'SQL • Python • C',
+},
 ];
 
 export type Certification = { issuer: string; name: string; link: string };
@@ -243,74 +225,71 @@ export type SkillCategory = { id: string; title: string; subtitle: string; skill
 
 export const skillCategories: SkillCategory[] = [
   {
-    id: 'languages',
-    title: 'Languages',
-    subtitle: 'Java is the primary language',
-    skills: [
-      { name: 'Java', mono: 'Jv', note: 'Primary' },
-      { name: 'Python', mono: 'Py' },
-      { name: 'C', mono: 'C' },
-      { name: 'C++', mono: 'C+' },
-    ],
-  },
-  {
-    id: 'frontend',
-    title: 'Frontend',
-    subtitle: 'Interfaces & the web platform',
-    skills: [
-      { name: 'React', mono: 'Re' },
-      { name: 'HTML', mono: 'Ht' },
-      { name: 'CSS', mono: 'Cs' },
-      { name: 'JavaScript', mono: 'Js' },
-    ],
-  },
-  {
-    id: 'backend',
-    title: 'Backend',
-    subtitle: 'Server-side logic',
-    skills: [
-      { name: 'Node.js', mono: 'No' },
-      { name: 'Express.js', mono: 'Ex' },
-    ],
-  },
-  {
-    id: 'infra',
-    title: 'Infra & Tools',
-    subtitle: 'Shipping & architecture',
-    skills: [
-      { name: 'Docker', mono: 'Dk' },
-      { name: 'Docker Compose', mono: 'Dc' },
-      { name: 'REST APIs', mono: 'Ap' },
-      { name: 'Microservices', mono: 'Ms' },
-      { name: 'JWT Auth', mono: 'Jw' },
-      { name: 'Git / GitHub', mono: 'Gt' },
-      { name: 'Postman', mono: 'Pm' },
-    ],
-  },
-  {
-    id: 'databases',
-    title: 'Databases',
-    subtitle: 'Indexing • Normalization',
-    skills: [
-      { name: 'PostgreSQL', mono: 'Pg' },
-      { name: 'MongoDB', mono: 'Mg' },
-      { name: 'MySQL', mono: 'My' },
-    ],
-  },
-  {
-    id: 'fundamentals',
-    title: 'CS Fundamentals',
-    subtitle: 'The foundations',
-    skills: [
-      { name: 'DSA', mono: 'Ds' },
-      { name: 'OS', mono: 'Os' },
-      { name: 'CN', mono: 'Cn' },
-      { name: 'DBMS', mono: 'Db' },
-      { name: 'OOPs', mono: 'Oo' },
-      { name: 'Collections', mono: 'Co' },
-      { name: 'Multithreading', mono: 'Mt' },
-    ],
-  },
+  id: 'languages',
+  title: 'Programming Languages',
+  subtitle: 'Core programming languages',
+  skills: [
+    { name: 'Java', mono: 'Jv' },
+    { name: 'Python', mono: 'Py' },
+    { name: 'C', mono: 'C' },
+    { name: 'SQL', mono: 'Sq' },
+    { name: 'JavaScript', mono: 'Js' },
+  ],
+},
+{
+  id: 'fundamentals',
+  title: 'CS Fundamentals',
+  subtitle: 'Core computer science concepts',
+  skills: [
+    { name: 'DSA', mono: 'Ds' },
+    { name: 'OOP', mono: 'Oo' },
+    { name: 'Problem Solving', mono: 'Ps' },
+    { name: 'Operating Systems', mono: 'Os' },
+    { name: 'System Design (Basics)', mono: 'Sd' },
+    { name: 'Computer Networks', mono: 'Cn' },
+  ],
+},
+{
+  id: 'backend-ai-data',
+  title: 'Backend, AI & Data',
+  subtitle: 'Backend development & machine learning',
+  skills: [
+    { name: 'FastAPI', mono: 'Fa' },
+    { name: 'Node.js', mono: 'No' },
+    { name: 'Express.js', mono: 'Ex' },
+    { name: 'LangGraph', mono: 'Lg' },
+    { name: 'Scikit-learn', mono: 'Sk' },
+    { name: 'Pandas', mono: 'Pd' },
+    { name: 'NumPy', mono: 'Np' },
+    { name: 'BigQuery', mono: 'Bq' },
+  ],
+},
+{
+  id: 'cloud-tools',
+  title: 'Cloud & Tools',
+  subtitle: 'Cloud platforms & development tools',
+  skills: [
+    { name: 'Google Cloud Platform', mono: 'Gcp' },
+    { name: 'AWS', mono: 'Aw' },
+    { name: 'Git', mono: 'Gt' },
+    { name: 'VS Code', mono: 'Vs' },
+    { name: 'Jupyter Notebook', mono: 'Jn' },
+    { name: 'Google Colab', mono: 'Gc' },
+  ],
+},
+{
+  id: 'frontend',
+  title: 'Frontend & Visualization',
+  subtitle: 'Web development & data visualization',
+  skills: [
+    { name: 'React', mono: 'Re' },
+    { name: 'TypeScript', mono: 'Ts' },
+    { name: 'HTML', mono: 'Ht' },
+    { name: 'CSS', mono: 'Cs' },
+    { name: 'Power BI', mono: 'Pb' },
+    { name: 'Microsoft Excel', mono: 'Xl' },
+  ],
+},
   {
     id: 'interests',
     title: 'Interests',
@@ -328,27 +307,32 @@ export const skillCategories: SkillCategory[] = [
  * where the skill appears in the projects, certifications or achievements on the resume.
  */
 export const skillEvidence: Record<string, string[]> = {
-  Java: ['Oracle Java Certified Foundations Associate', 'HackerRank 5-star'],
-  Python: ['PolicyGuard AI', 'Cisco Python Essentials 1', 'HackerRank 5-star'],
-  C: ['HackerRank 5-star'],
+  Java: ['Oracle Java Certified Foundations Associate', 'HackerRank 4-star'],
+  Python: ['PolicyGuard AI', 'AI Engineer Intern – PragyaShal', 'Cisco Python Essentials 1', 'HackerRank 4-star'],
+  C: ['HackerRank 4-star'],
+  SQL: ['NPTEL Database Management System', 'Oracle Database Foundations', 'HackerRank 4-star'],
+  JavaScript: ['Cisco JavaScript Essentials 1 & 2'],
   React: ['Payment Gateway System', 'Multi-Tenant SaaS Platform'],
   HTML: ['Pearson IT Specialist – HTML and CSS', 'Cisco HTML Essentials'],
   CSS: ['Pearson IT Specialist – HTML and CSS', 'Cisco CSS Essentials'],
-  JavaScript: ['Cisco JavaScript Essentials 1 & 2'],
   'Node.js': ['Payment Gateway System', 'Multi-Tenant SaaS Platform'],
   'Express.js': ['Payment Gateway System'],
+  FastAPI: ['AI Engineer Intern – PragyaShal'],
+  LangGraph: ['AI Engineer Intern – PragyaShal'],
+  'Scikit-learn': ['B.Tech CSE(AI)', 'NPTEL Deep Learning'],
+  Pandas: ['AI Engineer Intern – PragyaShal'],
+  NumPy: ['AI Engineer Intern – PragyaShal'],
+  BigQuery: ['AI Engineer Intern – PragyaShal'],
+  'Google Cloud Platform': ['AI Engineer Intern – PragyaShal'],
+  'AWS': ['AWS Certified AI Practitioner', 'AWS Academy Cloud Foundations'],
   Docker: ['Payment Gateway System'],
   'Docker Compose': ['Multi-Tenant SaaS Platform'],
-  'REST APIs': ['PolicyGuard AI'],
-  Microservices: ['Payment Gateway System'],
-  'JWT Auth': ['Multi-Tenant SaaS Platform'],
-  'Git / GitHub': ['GitHub Foundations'],
+  'Git': ['GitHub Foundations'],
   PostgreSQL: ['Payment Gateway System', 'Multi-Tenant SaaS Platform'],
   MongoDB: ['MongoDB Certified Associate Developer'],
-  DBMS: ['NPTEL Database Management System', 'Oracle Database Foundations'],
-  DSA: ['AlgoUniversity Tech Fellow', '850+ problems solved'],
+  DSA: ['GFG 300+', 'CodeChef 200+', '850+ problems solved'],
   'Cloud Computing (AWS)': ['AWS Certified AI Practitioner', 'AWS Academy Cloud Foundations'],
-  'Machine Learning': ['B.Tech AI & ML', 'NPTEL Deep Learning'],
+  'Machine Learning': ['B.Tech CSE(AI)', 'NPTEL Deep Learning', 'NPTEL Fundamentals of AI'],
 };
 
 export type Episode = {
@@ -378,45 +362,38 @@ export const seasons: Season[] = [
   {
     number: 1,
     title: 'The Beginning',
-    period: '2021 – 2023',
-    synopsis: 'Intermediate years at Sri Chaitanya Junior College, Kakinada — Mathematics, Physics and Chemistry.',
+    period: '2022 – 2024',
+    synopsis: 'Intermediate years at Narayana Junior College, Anantapur — Mathematics, Physics and Chemistry.',
     episodes: [
       {
         code: 'S01 E01',
         title: 'The Foundation',
-        description: 'BIEAP, MPC at Sri Chaitanya Junior College, Kakinada — finishing with a score of 925/1000.',
+        description: 'BIEAP, MPC at Narayana Junior College, Anatapr — finishing with a score of 893/1000.',
         tags: ['MPC', 'BIEAP'],
-        runtime: 'Jun 2021 – May 2023',
+        runtime: 'Jun 2022 – May 2024',
         palette: amber,
       },
     ],
   },
   {
     number: 2,
-    title: 'Enter: AI & ML',
-    period: '2023 – Present',
-    synopsis: 'B.Tech in Artificial Intelligence and Machine Learning at Aditya Engineering College, Surampalem.',
+    title: 'Enter: CSE AI & ML',
+    period: '2024 – Present',
+    synopsis: 'B.Tech in Computer Science and Engineering (Artificial Intelligence) at Madanapalle Institute of Technology and Scinece, Madanapalle.',
     episodes: [
       {
         code: 'S02 E01',
         title: 'The Engineer',
-        description: 'Bachelor of Technology in Artificial Intelligence and Machine Learning — CGPA 9.10.',
-        tags: ['B.Tech', 'AI & ML', 'CGPA 9.10'],
-        runtime: 'Oct 2023 – Present',
+        description: 'Bachelor of Technology in Computer Science and Engineering (Artificial Intelligence) — CGPA 8.59.',
+        tags: ['B.Tech', 'CSE(AI)', 'CGPA 8.59'],
+        runtime: 'Oct 2024 – Present',
         palette: violet,
       },
+      
       {
         code: 'S02 E02',
-        title: 'The Topper',
-        description: 'AIML Branch Topper with a 9.24 SGPA for the semester.',
-        tags: ['9.24 SGPA', 'Branch Topper'],
-        runtime: 'One semester',
-        palette: crimson,
-      },
-      {
-        code: 'S02 E03',
         title: 'The Problem Solver',
-        description: 'LeetCode 350+ (peak 1442), GFG 300+ (1436), CodeChef 200+ and HackerRank 5-star badges in C, Python, Java and SQL.',
+        description: 'GFG 300+ (1436), CodeChef 200+ and HackerRank 4-star badges in SQL, Python and C.',
         tags: ['DSA', 'LeetCode', 'GFG', 'CodeChef', 'HackerRank'],
         runtime: '850+ problems',
         palette: jade,
@@ -461,12 +438,12 @@ export const seasons: Season[] = [
     period: '2026',
     synopsis: 'Three Originals — an AI platform, a payment gateway and a multi-tenant SaaS — plus national-level recognition.',
     episodes: [
-      {
+          {
         code: 'S04 E01',
         title: 'The AI Builder',
         description: 'PolicyGuard AI — LLM-based Q&A and key-information extraction across 500+ policy documents at 92% accuracy.',
         tags: ['Python', 'NLP', 'LLM'],
-        runtime: '2026',
+        runtime: '2025',
         palette: crimson,
       },
       {
@@ -474,14 +451,14 @@ export const seasons: Season[] = [
         title: 'The Architect',
         description: 'Payment Gateway System and Multi-Tenant SaaS Platform — state machines, microservices, tenant isolation and RBAC.',
         tags: ['Node.js', 'PostgreSQL', 'Docker'],
-        runtime: '2026',
+        runtime: '2025 – 2026',
         palette: amber,
       },
       {
         code: 'S04 E03',
-        title: 'The Fellow',
-        description: 'Selected as a Tech Fellow at AlgoUniversity and reached the Semi-Finals of Flipkart GRiD 7.0.',
-        tags: ['AlgoUniversity', 'Flipkart GRiD 7.0'],
+        title: 'The Hackathon Winner',
+        description: '1st Prize at Kodemaster.ai Hackathon (₹35,000) and Top 12 Finalist at Hackathon 360° 2.0 out of 300+ teams.',
+        tags: ['Kodemaster.ai', 'Hackathon 360°'],
         runtime: 'National stage',
         palette: ocean,
       },
@@ -489,12 +466,36 @@ export const seasons: Season[] = [
   },
   {
     number: 5,
+    title: 'The AI Intern',
+    period: 'Jun 2026 – Jul 2026',
+    synopsis: 'AI Engineer Intern at PragyaShal Cloud Academy — building multi-agent KPI investigation systems on Google Cloud.',
+    episodes: [
+      {
+        code: 'S05 E01',
+        title: 'The AI Engineer',
+        description: 'Developed a multi-agent business KPI investigation system using Python, FastAPI, LangGraph, Gemini API and Google Cloud.',
+        tags: ['Python', 'FastAPI', 'LangGraph', 'GCP', 'Gemini AI'],
+        runtime: 'Jun 2026 – Jul 2026',
+        palette: jade,
+      },
+      {
+        code: 'S05 E02',
+        title: 'The Cloud Builder',
+        description: 'Built a Cloud data pipeline using BigQuery, Cloud Functions, Pub/Sub and Cloud Storage for ETL across sales, inventory and financial data.',
+        tags: ['BigQuery', 'Cloud Functions', 'Pub/Sub'],
+        runtime: 'PragyaShal Cloud Academy',
+        palette: ocean,
+      },
+    ],
+  },
+  {
+    number: 6,
     title: "What's Next",
     period: 'Now streaming',
     synopsis: 'The interests on the resume point to the next arc of the story.',
     episodes: [
       {
-        code: 'S05 E01',
+        code: 'S06 E01',
         title: 'The Next Chapter',
         description: 'Exploring System Design, Cloud Computing (AWS) and Machine Learning.',
         tags: ['System Design', 'AWS', 'Machine Learning'],
@@ -510,12 +511,12 @@ export type TopPick = { label: string; title: string; detail: string; palette: P
 export const topPicks: TopPick[] = [
   { label: 'Primary language', title: 'Java', detail: 'Listed as primary on the resume • Oracle certified', palette: amber },
   { label: 'The AI Original', title: 'PolicyGuard AI', detail: '500+ documents • 92% accuracy', palette: crimson },
-  { label: 'Biggest stage', title: 'Flipkart GRiD 7.0', detail: 'Semi-Finalist', palette: ocean },
-  { label: 'National selection', title: 'AlgoUniversity', detail: 'Tech Fellow', palette: violet },
-  { label: 'Academic high', title: 'Branch Topper', detail: '9.24 SGPA in AI & ML', palette: jade },
+  { label: 'Hackathon Winner', title: 'Kodemaster.ai', detail: '1st Prize • ₹35,000', palette: ocean },
+  { label: 'Top 12 Finalist', title: 'Hackathon 360° 2.0', detail: 'Out of 300+ teams', palette: violet },
+  { label: 'Academic high', title: 'CGPA 8.59', detail: 'B.Tech CSE(AI) • MITS', palette: jade },
   { label: 'Cloud credential', title: 'AWS AI Practitioner', detail: 'AWS Certified', palette: amber },
   { label: 'Problems solved', title: '850+', detail: 'LeetCode 350+ • GFG 300+ • CodeChef 200+', palette: crimson },
-  { label: 'The training arc', title: '1 Year of FSD', detail: 'Technical Hub Pvt Ltd', palette: ocean },
+  { label: 'AI Internship', title: 'PragyaShal Cloud Academy', detail: 'AI Engineer Intern • Jun–Jul 2026', palette: ocean },
   { label: 'Database credential', title: 'MongoDB', detail: 'Certified Associate Developer', palette: jade },
   { label: 'Current focus', title: 'System Design', detail: 'with Cloud (AWS) & Machine Learning', palette: violet },
 ];
@@ -526,9 +527,9 @@ export type IntroSlide = { kicker: string; title: string; lines: string[]; chips
 export const introSlides: IntroSlide[] = [
   {
     kicker: 'Education',
-    title: 'B.Tech · AI & ML',
-    lines: ['Aditya Engineering College, Surampalem', 'October 2023 – Present'],
-    chips: ['CGPA 9.10'],
+    title: 'B.Tech · CSE(AI)',
+    lines: ['Madanapalle Institute of Technology and Science, Madanapalle', 'October 2024 – Present'],
+    chips: ['CGPA 8.59'],
   },
   {
     kicker: 'Skills',
@@ -537,9 +538,9 @@ export const introSlides: IntroSlide[] = [
     chips: ['Java', 'Python', 'React', 'Node.js', 'Docker', 'PostgreSQL'],
   },
   {
-    kicker: 'Training',
-    title: 'The Training Arc',
-    lines: ['One year of intensive Full‑Stack Development training', 'Trainee · Technical Hub Pvt Ltd · May 2025 – June 2026', 'Frontend · Backend · Databases · Deployment'],
+    kicker: 'Experience',
+    title: 'AI Engineer Intern',
+    lines: ['PragyaShal Cloud Academy · Jun 2026 – Jul 2026', 'Multi-agent KPI investigation · LangGraph · Gemini API · Google Cloud', 'BigQuery · Cloud Functions · Pub/Sub · Isolation Forest'],
   },
   {
     kicker: 'Projects',
@@ -549,7 +550,7 @@ export const introSlides: IntroSlide[] = [
   {
     kicker: 'Achievements',
     title: 'Top Moments',
-    lines: ['Tech Fellow — AlgoUniversity', 'Semi-Finalist — Flipkart GRiD 7.0', 'AIML Branch Topper — 9.24 SGPA'],
+    lines: ['1st Prize — Kodemaster.ai Hackathon • ₹35,000', 'Top 12 Finalist — Hackathon 360° 2.0 (300+ teams)', 'HackerRank 4-star in SQL, Python & C'],
   },
   {
     kicker: 'Certified',
@@ -563,7 +564,7 @@ export const introSlides: IntroSlide[] = [
   },
 ];
 
-export type ProfileId = 'sushmita' | 'recruiter' | 'developer' | 'creative';
+export type ProfileId = 'praneeth' | 'recruiter' | 'developer' | 'creative';
 export type SectionId = 'about' | 'journey' | 'originals' | 'picks' | 'skills' | 'moments' | 'story';
 
 export const viewerProfiles: {
@@ -574,8 +575,8 @@ export const viewerProfiles: {
   order: SectionId[];
 }[] = [
   {
-    id: 'sushmita',
-    name: 'Sushmita',
+    id: 'praneeth',
+    name: 'Praneeth',
     blurb: 'The full series, in order',
     color: '#e5132b',
     order: ['about', 'journey', 'originals', 'picks', 'skills', 'moments', 'story'],

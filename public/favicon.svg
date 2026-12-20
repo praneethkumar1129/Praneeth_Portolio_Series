@@ -1,1 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#07070a"/><path d="M42 18c-3-3-7-4-11-4-7 0-12 4-12 10 0 13 26 8 26 20 0 5-5 8-11 8-5 0-9-2-12-5" fill="none" stroke="#e5132b" stroke-width="7" stroke-linecap="round"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Red modern P on black background">
+  <defs>
+    <linearGradient id="red" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff2424"/>
+      <stop offset="0.55" stop-color="#ed0000"/>
+      <stop offset="1" stop-color="#a90000"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="#000"/>
+  <path fill="url(#red)" d="M105 78H318c91 0 145 43 145 111 0 69-57 117-146 117H231l-27 128-93 0 59-285h145c36 0 57-17 57-43 0-25-20-40-56-40H168l-63-88Z"/>
+  <path fill="#000" d="M248 177h69c22 0 34 10 34 28s-13 30-35 30h-78l10-58Z"/>
+</svg>

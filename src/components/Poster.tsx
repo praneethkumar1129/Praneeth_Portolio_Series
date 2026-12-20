@@ -97,8 +97,16 @@ export function ProjectArt({ project, className = '' }: { project: Project; clas
 export function SeriesMark({ className = '' }: { className?: string }) {
   return (
     <span className={`inline-flex items-center gap-1.5 ${className}`}>
-      <svg viewBox="0 0 24 32" className="h-[1.1em] w-auto" aria-hidden>
-        <path d="M18 6c-1.8-1.8-4-2.6-6.5-2.6C7.6 3.4 5 5.6 5 9c0 7.6 14 4.6 14 11.6 0 3-2.8 5-6.4 5-3 0-5.4-1.2-7.2-3" fill="none" stroke="#e5132b" strokeWidth="4" strokeLinecap="round" />
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" className="h-[1.1em] w-auto" aria-hidden>
+        <defs>
+          <linearGradient id="pm" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stopColor="#ff2424"/>
+            <stop offset="0.55" stopColor="#ed0000"/>
+            <stop offset="1" stopColor="#a90000"/>
+          </linearGradient>
+        </defs>
+        <path fill="url(#pm)" d="M105 78H318c91 0 145 43 145 111 0 69-57 117-146 117H231l-27 128-93 0 59-285h145c36 0 57-17 57-43 0-25-20-40-56-40H168l-63-88Z"/>
+        <path fill="#000" d="M248 177h69c22 0 34 10 34 28s-13 30-35 30h-78l10-58Z"/>
       </svg>
       <span className="font-sans text-[0.62em] font-bold tracking-[0.36em] text-mist">SERIES</span>
     </span>
