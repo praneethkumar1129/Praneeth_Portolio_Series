@@ -149,7 +149,7 @@ function Series() {
           </motion.div>
         )}
       </AnimatePresence>
+      <SpeedInsights />
     </LayoutGroup>
-    <SpeedInsights />
   );
 }
