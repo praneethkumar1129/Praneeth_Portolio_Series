@@ -13,10 +13,10 @@ export const profile = {
   seriesTag: 'THE SERIES',
   /** Fictional studio card shown at the very start of the opening sequence. */
   originalLabel: 'A Yeturi ORIGINAL',
-  role: 'Full-Stack Developer',
-  tagline: ['Full-Stack Developer', 'CSE(AI)', 'Java'],
+  role: 'Full-Stack Developer & AI Engineer',
+  tagline: ['Full-Stack Developer & AI Engineer', 'CSE(AI)', 'Java'],
   intro:
-    'A B.Tech Computer Science and Engineering(Artificial Intelligence) student (CGPA 8.59) and full-stack developer building AI-powered platforms, payment systems and multi-tenant SaaS with Java, Python, React, Node.js and Docker.',
+    'A B.Tech Computer Science and Engineering (Artificial Intelligence) student (CGPA 8.5) and Full-Stack Developer & AI Engineer building AI-powered platforms, multi-agent systems and real-time applications with Java, Python, React, Node.js, FastAPI and cloud technologies.',
   location: 'Anantapur, Andhra Pradesh',
   email: 'praneethkumar1129@gmail.com',
   links: {
@@ -83,84 +83,96 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    id: 'policyguard-ai',
-    title: 'PolicyGuard AI',
-    year: '2025',
-    genre: 'AI • NLP • LLM • REST API',
-    logline: 'An AI-powered policy analysis platform across web, browser extension, mobile and desktop applications.',
-    stack: ['Python', 'NLP', 'LLM', 'REST API'],
-    build: [
-      'Built an AI-powered policy analysis platform across web, browser extension, mobile, and desktop applications, processing 500+ policy documents with 92% accuracy and reducing manual review time by 60% across 8 policy categories.',
-      'Engineered LLM-based Q&A, key-information extraction, and REST API integration for 10+ document types, enabling real-time policy insights and reducing decision turnaround time by 45%.',
-    ],
-    features: [
-      'LLM-based Q&A over policy documents',
-      'Key-information extraction',
-      'REST API integration for 10+ document types',
-      'Web, browser extension, mobile & desktop apps',
-      'Real-time policy insights',
-    ],
-    metrics: [
-      { value: '500+', label: 'policy documents processed' },
-      { value: '92%', label: 'accuracy' },
-      { value: '60%', label: 'less manual review time' },
-      { value: '45%', label: 'faster decision turnaround' },
-      { value: '8', label: 'policy categories' },
-    ],
+  id: 'internal-docs-ai-agent',
+  title: 'Internal Docs Q&A AI Agent',
+  year: '2025',
+  genre: 'AI • LLM • AWS • Full Stack',
+  logline: 'An AI-powered knowledge assistant that enables users to query internal company documents and retrieve relevant information through an intelligent conversational interface.',
+  stack: ['React', 'Tailwind CSS', 'AWS Bedrock', 'Netlify'],
+  build: [
+    'Developed an AI-powered document Q&A agent using AWS Bedrock to query internal company documents and retrieve relevant information through natural language interactions.',
+    'Built an interactive frontend with React and Tailwind CSS, integrating a knowledge base to simplify document discovery and improve internal information accessibility.',
+    'Achieved Top 12 among 300+ teams in Hackathon 360° through collaborative full-stack development.'
+  ],
+  features: [
+    'AI-powered document question answering',
+    'AWS Bedrock integration',
+    'Internal knowledge-base integration',
+    'Natural language document search',
+    'Interactive React-based interface',
+    'Responsive UI with Tailwind CSS',
+    'Netlify deployment'
+  ],
+  metrics: [
+    { value: 'Top 12', label: 'hackathon achievement' },
+    { value: '300+', label: 'competing teams' },
+    { value: 'AWS', label: 'AI infrastructure' }
+  ],
     palette: { from: '#2a0610', via: '#7a0f24', to: '#0b0710', accent: '#ff3d5a' },
     motif: 'shield',
   },
   {
-    id: 'payment-gateway',
-    title: 'Payment Gateway System',
-    year: '2025',
-    genre: 'FinTech • Microservices • Real-Time',
-    logline: 'A production-grade payment gateway with state-machine transaction flows, microservices architecture and real-time webhooks.',
-    stack: ['Node.js', 'Express.js', 'React', 'PostgreSQL', 'Docker', 'Stripe API'],
-    build: [
-      'Built a production-grade payment gateway processing 1,000+ transactions with 99.8% uptime using state-machine transaction flows and microservices architecture.',
-      'Implemented real-time webhook notifications, idempotency keys, and retry logic to ensure zero duplicate charges across all payment events.',
-    ],
-    features: [
-      'State-machine transaction flows',
-      'Microservices architecture',
-      'Real-time webhook notifications',
-      'Idempotency keys & retry logic',
-      'Zero duplicate charges',
-    ],
-    metrics: [
-      { value: '1,000+', label: 'transactions processed' },
-      { value: '99.8%', label: 'uptime' },
-      { value: '0', label: 'duplicate charges' },
-    ],
-    github: 'https://github.com/praneethkumar1129/Payment-gateway-system-Project',
+  id: 'rythumitra',
+  title: 'RythuMitra',
+  year: '2026',
+  genre: 'AgriTech • AI • Full Stack • SaaS',
+  logline: 'An AI-powered agriculture assistance platform helping farmers make smarter farming decisions through crop recommendations, disease detection, weather insights and agricultural services.',
+  stack: ['React', 'Vite', 'Python', 'FastAPI', 'MongoDB Atlas', 'Gemini API', 'OpenWeatherMap API'],
+  build: [
+    'Developed a full-stack agriculture assistance platform using React and FastAPI, integrating farmer registration, crop recommendations, agricultural services and real-time weather information.',
+    'Designed a smart farming dashboard featuring soil and water-based crop recommendations, plant disease detection, multi-crop land division and market demand visualization.',
+    'Implemented voice-assisted farmer onboarding with Telugu text-to-speech, JWT authentication, weather alerts and an agricultural job marketplace.'
+  ],
+  features: [
+    'Voice-assisted farmer registration',
+    'Telugu text-to-speech dashboard',
+    'Soil, water and location-based crop recommendations',
+    'Smart multi-crop land division',
+    'Plant disease detection through image uploads',
+    'Market demand visualization with Recharts',
+    'Real-time weather alerts and farming insights',
+    'Agricultural job marketplace',
+    'Government schemes information',
+    'JWT-based authentication'
+  ],
+  metrics: [
+    { value: '10+', label: 'agriculture-focused features' },
+    { value: 'Telugu', label: 'voice-assisted experience' },
+    { value: 'Real-Time', label: 'weather integration' },
+    { value: 'Full Stack', label: 'end-to-end architecture' }
+  ],
+    github: 'https://github.com/praneethkumar1129/RythuMitra',
     palette: { from: '#1a0d02', via: '#8a4a07', to: '#0a0806', accent: '#ffb547' },
     motif: 'flow',
   },
   {
-    id: 'multi-tenant-saas',
-    title: 'Multi-Tenant SaaS Platform',
-    year: '2026',
-    genre: 'SaaS • Security • DevOps',
-    logline: 'Shared-database multi-tenancy with strict tenant isolation and 4-level JWT/RBAC.',
-    stack: ['Node.js', 'React', 'PostgreSQL', 'Docker Compose'],
-    build: [
-      'Architected shared-database multi-tenancy for 50+ concurrent tenants with strict tenant_id isolation and 4-level JWT/RBAC, achieving zero unauthorized-access incidents across 200+ users.',
-      'Implemented Docker Compose one-command deployment, reducing environment setup time from 45 minutes to under 2 minutes.',
-    ],
-    features: [
-      'Shared-database multi-tenancy',
-      'Strict tenant_id isolation',
-      '4-level JWT / RBAC',
-      'One-command Docker Compose deployment',
-    ],
-    metrics: [
-      { value: '50+', label: 'concurrent tenants' },
-      { value: '200+', label: 'users' },
-      { value: '0', label: 'unauthorized-access incidents' },
-      { value: '45m → <2m', label: 'environment setup time' },
-    ],
-    github: 'https://github.com/praneethkumar1129/Multi-Tenant-SaaS-Platform',
+  id: 'modern-chat',
+  title: 'Modern Chat',
+  year: '2025',
+  genre: 'Real-Time • Backend • WebSockets • Security',
+  logline: 'A secure real-time communication platform featuring password-protected chat rooms, WebSocket-based messaging and live user presence tracking.',
+  stack: ['React', 'TypeScript', 'Node.js', 'Express.js', 'Socket.io'],
+  build: [
+    'Developed a secure real-time chat platform supporting 100+ concurrent users with password-protected rooms and real-time communication.',
+    'Implemented WebSocket-based messaging using Socket.io, achieving sub-second response times and real-time user presence tracking.',
+    'Optimized server-side performance through ephemeral in-memory message handling, eliminating persistent message storage requirements.'
+  ],
+  features: [
+    'Real-time WebSocket communication',
+    'Password-protected chat rooms',
+    '100+ concurrent user support',
+    'Live user presence tracking',
+    'Sub-second message response',
+    'In-memory message handling',
+    'Secure room-based communication',
+    'Responsive React interface'
+  ],
+  metrics: [
+    { value: '100+', label: 'concurrent users supported' },
+    { value: '<1s', label: 'message response time' },
+    { value: '100%', label: 'elimination of persistent message storage' }
+  ],
+    github: 'https://github.com/praneethkumar1129/SecretTalk',
     palette: { from: '#04121f', via: '#0f4c6e', to: '#05080d', accent: '#4cc9ff' },
     motif: 'tenants',
   },
